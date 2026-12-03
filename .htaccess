@@ -22,6 +22,9 @@ ErrorDocument 404 /404.html
     RewriteRule ^(about|about-us|company)/?$ /o-kompanii/ [R=301,L,NC]
     RewriteRule ^(catalog|katalog|products)/?$ /materials/ [R=301,L,NC]
     RewriteRule ^(docs|documents|dokumentaciya|sertifikaty|certificates)/?$ /dokumenty/ [R=301,L,NC]
+
+    # Убранный повтор: под этим адресом лежала копия сертификата по ПБ на КТпротект Э-01, Э-21, У-15
+    RewriteRule ^dokumenty/sertifikaty/sertifikat-sootvetstviya-pb-na-sistemu-ktgrunt-e-21-ktprotekt-e-21\.pdf$ /dokumenty/sertifikaty/sertifikat-sootvetstviya-po-pb-ktprotekt-e-01-ktprotekt-e-21-ktprotekt.pdf [R=301,L]
 </IfModule>
 
 # Заголовки безопасности: сайт нельзя встроить в чужую страницу, при переходе на другие сайты
