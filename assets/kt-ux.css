@@ -109,3 +109,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 /* Плавающая кнопка Telegram-бота над WhatsApp */
 .fab-tg { color: #fff; background: #229ed9; border-radius: 50%; display: grid; place-items: center; width: 56px; height: 56px; box-shadow: 0 12px 30px #229ed959; }
 .fab-tg svg { fill: currentColor; width: 28px; height: 28px; display: block; margin-left: -2px; }
+
+/* Бегущая лента материалов на главной */
+.mq{background:#0f1a2b;padding:22px 0 18px;overflow:hidden}
+.mq-title{margin:0 0 12px;text-align:center;color:#fff;font-weight:700;font-size:18px}
+.mq-track{overflow:hidden}
+.mq-row{display:flex;gap:14px;width:max-content;padding:4px 7px;animation:mq-run 150s linear infinite}
+.mq-track:hover .mq-row,.mq-track:focus-within .mq-row,.mq-track:active .mq-row{animation-play-state:paused}
+.mq-card{width:170px;flex:none;background:#fff;border-radius:12px;padding:8px;text-decoration:none;color:#14243d;text-align:center;font-weight:600;font-size:14px;line-height:1.25;transition:transform .15s}
+.mq-card:hover{transform:translateY(-3px)}
+.mq-card img{width:100%;height:130px;object-fit:contain;display:block}
+.mq-card span{display:block;margin-top:6px}
+@keyframes mq-run{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq-track{overflow-x:auto}.mq-row{animation:none}}
