@@ -20,6 +20,6 @@ for f in ['index.html', 'kz/index.html', 'tg/index.html', 'uz/index.html']:
     m = '<div class="hero-orb"></div>'
     assert s.count(m) == 1, f
     s = s.replace(m, m + BLOCK)
-    s = s.replace('kt-ux.css?v=8', 'kt-ux.css?v=9')
+    s = s.replace('kt-ux.css?v=9', 'kt-ux.css?v=10')
     p.write_text(s, encoding='utf8')
 print('ok')
