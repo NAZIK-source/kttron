@@ -27,7 +27,8 @@ DROPS = ''.join(
 BLOCK = (S + '<div class="kw" aria-hidden="true"><div class="kw-box">'
          '<div class="kw-fall"><i class="kw-s kw-halo"></i><i class="kw-s kw-s1"></i><i class="kw-s kw-s2"></i><i class="kw-s kw-s3"></i>' + STREAKS + '</div>'
          '<i class="kw-mist"></i><i class="kw-mist kw-mist2"></i><i class="kw-foam"></i><i class="kw-foam kw-foam2"></i><i class="kw-line"></i>' + FOAMB + DROPS +
-         '<div class="kw-fly"><div class="kw-bob">' + BIRD + '</div></div></div></div>' + E)
+         '<div class="kw-fly"><div class="kw-bob">' + BIRD + '</div></div>'
+         '<div class="kw-fly kw-fly2"><div class="kw-bob">' + BIRD + '</div></div></div></div>' + E)
 for f in ['index.html', 'kz/index.html', 'tg/index.html', 'uz/index.html']:
     p = ROOT / f
     s = p.read_text(encoding='utf8')
@@ -35,6 +36,6 @@ for f in ['index.html', 'kz/index.html', 'tg/index.html', 'uz/index.html']:
     a = s.index('<section class="hero">')
     b = s.index('</section>', a)
     s = s[:b] + BLOCK + '\n      ' + s[b:]
-    s = re.sub(r'kt-ux\.css\?v=\d+', 'kt-ux.css?v=12', s)
+    s = re.sub(r'kt-ux\.css\?v=\d+', 'kt-ux.css?v=13', s)
     p.write_text(s, encoding='utf8')
 print('ok')
