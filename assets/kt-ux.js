@@ -235,3 +235,23 @@
     }
   }
 })();
+
+/* Курс валют (НБ РК) — карточка в правом верхнем углу, виджет с rates.aquaprice.kz */
+(function () {
+  try {
+    if (window.__ktFxLoaded) return;
+    window.__ktFxLoaded = 1;
+    function add() {
+      var sp = document.createElement('span');
+      sp.className = 'fx-rates';
+      sp.setAttribute('data-mode', 'corner');
+      var sc = document.createElement('script');
+      sc.src = 'https://rates.aquaprice.kz/widget.js';
+      sc.async = true;
+      document.body.appendChild(sp);
+      document.body.appendChild(sc);
+    }
+    if (document.body) add();
+    else document.addEventListener('DOMContentLoaded', add);
+  } catch (e) {}
+})();
